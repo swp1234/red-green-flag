@@ -1,4 +1,4 @@
-const CACHE_NAME = 'red-green-flag-v3';
+const CACHE_NAME = 'red-green-flag-v3-bridge225';
 const ASSETS = [
   '/red-green-flag/',
   '/red-green-flag/index.html',
