@@ -593,7 +593,8 @@ body {
 @media (max-width: 400px) {
     .start-card h1 { font-size: 1.35rem; }
     .question-text { font-size: 1.05rem; }
-    .dimension { grid-template-columns: 80px 1fr 36px; }
+    .dimension { grid-template-columns: 112px 1fr 36px; }
+    .dim-label { overflow-wrap: anywhere; }
 }
 
 /* ===== Next-Step Hero Funnel Card ===== */
